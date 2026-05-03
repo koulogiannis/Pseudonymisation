@@ -1,0 +1,6 @@
+@Pseudonymisation_HostAddress = http://localhost:5158
+
+GET {{Pseudonymisation_HostAddress}}/pseudonymisation/
+Accept: application/json
+
+###
